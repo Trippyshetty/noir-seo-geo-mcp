@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "noir-seo-geo-mcp": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "github:Trippyshetty/noir-seo-geo-mcp"
+      ]
+    }
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "name": "noir-seo-geo-mcp",
+  "version": "1.0.0",
+  "description": "Zero-cost Model Context Protocol (MCP) server for auditing JSON-LD entity graphs, llms.txt GEO readiness, XML sitemaps, and technical SEO headers — built by Noir Digital Agency.",
+  "type": "module",
+  "bin": {
+    "noir-seo-geo-mcp": "./bin/server.mjs"
+  },
+  "scripts": {
+    "start": "node ./bin/server.mjs",
+    "smoke": "node ./bin/smoke.mjs"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "seo",
+    "geo",
+    "json-ld",
+    "llms-txt",
+    "ai-automation"
+  ],
+  "author": "Shashank Shetty <shashank@noirdigitalagency.com> (https://noirdigitalagency.com)",
+  "license": "MIT",
+  "homepage": "https://noirdigitalagency.com/automation/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Trippyshetty/noir-seo-geo-mcp.git"
+  }
+}
